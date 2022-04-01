@@ -1,5 +1,3 @@
-# sv-relefra
-
 1. **Install Python** 3.7 or higher.
 
 [Download Python](https://www.python.org/downloads/)
